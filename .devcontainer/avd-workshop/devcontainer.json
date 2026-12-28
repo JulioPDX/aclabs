@@ -21,10 +21,10 @@
         "memory": "64gb",
         "storage": "128gb"
     },
-    "onCreateCommand": "chmod +x /avd-ws/addAliases.sh; /avd-ws/addAliases.sh; ssh-keygen -N \"\" -f /home/avd/.ssh/id_rsa",
-    "postCreateCommand": "python3 -m pip install --user -r /avd-ws/requirements.txt && /bin/entrypoint",
+    "onCreateCommand": "chmod +x /avd-workshop/addAliases.sh; /avd-workshop/addAliases.sh; ssh-keygen -N \"\" -f /home/avd/.ssh/id_rsa",
+    "postCreateCommand": "python3 -m pip install --user -r /avd-workshop/requirements.txt && /bin/entrypoint",
     "workspaceMount": "source=${localWorkspaceFolder}/labs/${containerWorkspaceFolder},target=/${containerWorkspaceFolder},type=bind",
-    "workspaceFolder": "/avd-ws",
+    "workspaceFolder": "/avd-workshop",
     "containerUser": "avd",
     "runArgs": ["--env-file", "${localWorkspaceFolder}/labs/${containerWorkspaceFolder}/.vscode/lab_vars.public.env"]
 }

@@ -16,7 +16,7 @@ The YAML structures you practiced in the previous guide appear throughout Ansibl
 
 ## Start in the workshop environment
 
-The workshop environment already provides Ansible and the required collections. From the workshop root (`/avd-ws` in the lab container), enter the exercise directory:
+The workshop environment already provides Ansible and the required collections. From the workshop root (`/avd-workshop` in the lab container), enter the exercise directory:
 
 ```bash
 cd fundamentals/ansible

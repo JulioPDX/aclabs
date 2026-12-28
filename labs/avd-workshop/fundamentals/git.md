@@ -39,7 +39,7 @@ Configuration - [https://git-scm.com/book/en/v2/Getting-Started-Installing-Git](
 
 When setting up Git for the first time, configure your author name and email address. Git records these values in your commits; they do not create a cryptographic signature. Also, set the default branch name to `main`.
 
-Run the following commands in the integrated terminal of the workshop's VS Code environment. Start from the workshop root: `/avd-ws` in the lab container, or `labs/avd-ws` in a repository checkout.
+Run the following commands in the integrated terminal of the workshop's VS Code environment. Start from the workshop root: `/avd-workshop` in the lab container, or `labs/avd-workshop` in a repository checkout.
 
 Set your name:
 

@@ -39,7 +39,7 @@ The four main areas of the VS Code GUI are:
 
 ![VS Code Screenshot](../assets/vscode_screenshot.png)
 
-This interface overview uses an example project. Your workshop files are under `/avd-ws` in the lab container. The Activity Bar icons and their positions depend on your extensions and layout settings.
+This interface overview uses an example project. Your workshop files are under `/avd-workshop` in the lab container. The Activity Bar icons and their positions depend on your extensions and layout settings.
 
 ## Extensions
 
@@ -73,7 +73,7 @@ Locate `fundamentals/samplefiles/` in the VS Code Explorer. The diagram below sh
 
 ![Workshop directories, including fundamentals/samplefiles](../assets/workshop_workspace.svg)
 
-In **Source Control**, select the `samplefiles` repository. If Git does not detect this nested repository automatically, open `fundamentals/samplefiles/` in a separate editor window using **File → Open Folder**. Its full path in the lab container is `/avd-ws/fundamentals/samplefiles`.
+In **Source Control**, select the `samplefiles` repository. If Git does not detect this nested repository automatically, open `fundamentals/samplefiles/` in a separate editor window using **File → Open Folder**. Its full path in the lab container is `/avd-workshop/fundamentals/samplefiles`.
 
 If you skipped the Git guide, select **Initialize Repository** in the Source Control view. This is equivalent to running `git init` in the sample directory. Use the [Git setup commands](git.md#setup) to configure your name, email address, and default branch if needed.
 

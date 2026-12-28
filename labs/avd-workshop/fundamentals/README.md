@@ -13,7 +13,7 @@ Begin from the [workshop workspace](../README.md#open-the-lab). The YAML worksho
 
 ![Workshop directories for the four fundamentals guides](../assets/workshop_workspace.svg)
 
-Start each guide from the workshop root (`/avd-ws` in the lab container, or `labs/avd-ws` in a repository checkout). Git and VS Code use `fundamentals/samplefiles/`. Return to the root before the YAML exercises, where `make check-yaml` checks syntax and `make build-yaml` renders the completed inputs locally. The Ansible guide then takes you into `fundamentals/ansible/` to use its own configuration and inventory.
+Start each guide from the workshop root (`/avd-workshop` in the lab container, or `labs/avd-workshop` in a repository checkout). Git and VS Code use `fundamentals/samplefiles/`. Return to the root before the YAML exercises, where `make check-yaml` checks syntax and `make build-yaml` renders the completed inputs locally. The Ansible guide then takes you into `fundamentals/ansible/` to use its own configuration and inventory.
 
 The banner deployment in the Ansible guide uses the running lab and targets its 16 fabric switches. The Git, editor, YAML, and local Ansible message exercises do not connect to devices.
 

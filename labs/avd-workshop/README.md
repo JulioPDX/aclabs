@@ -15,7 +15,7 @@ Take the optional integrations module between Day 2 and validation. The main AVD
 
 ## Working with the lab
 
-Run all root-level `make` commands from the workshop directory (`/avd-ws` in the container, or `labs/avd-ws` in a repository checkout).
+Run all root-level `make` commands from the workshop directory (`/avd-workshop` in the container, or `labs/avd-workshop` in a repository checkout).
 
 ```bash
 make inspect

@@ -3,7 +3,7 @@
 <desc id="desc">The workshop root contains separate samplefiles, YAML, and Ansible directories under fundamentals. Git and editor exercises use samplefiles, YAML uses its own inventory and group variables, and Ansible has a local configuration and inventory. Run make commands from the workshop root.</desc>
 <rect width="1100" height="490" fill="#fff"/>
 <text x="550" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#19354b">Workshop workspace</text>
-<text x="550" y="77" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#19354b">/avd-ws in the lab container · labs/avd-ws in a repository checkout</text>
+<text x="550" y="77" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#19354b">/avd-workshop in the lab container · labs/avd-workshop in a repository checkout</text>
 <rect x="20" y="115" width="330" height="225" rx="12" fill="#eef6fc" stroke="#4b83a8" stroke-width="2"/>
 <text x="185" y="153" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#19354b">Git and VS Code</text>
 <text x="185" y="191" text-anchor="middle" font-family="monospace" font-size="15" font-weight="400" fill="#19354b">fundamentals/samplefiles/</text>
